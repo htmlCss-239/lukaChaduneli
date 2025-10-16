@@ -1,0 +1,203 @@
+<html>
+
+<head>
+    <style>
+        body {
+            background-color: thistle;
+        }
+
+        header {
+            font-size: xx-large;
+            display: flex;
+            justify-content: center;
+        }
+
+        div {
+            display: flex;
+            justify-content: center;
+        }
+
+        img {
+            width: 300px;
+            height: 300px;
+            padding: 15px;
+
+        }
+
+        img:hover {
+            cursor: pointer;
+            padding: 30px;
+            margin: 20px;
+        }
+
+        p {
+            @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+            font-family: "Nunito Sans", sans-serif;
+
+        }
+
+        .table {
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.9em;
+            min-width: 400px;
+            border-radius: 5px 5px 0 0;
+            overflow: hidden;
+        }
+
+        .table thead tr {
+            background-color: #009879;
+            color: #fff;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .table th,
+        .table td {
+            padding: 12px 15px;
+        }
+
+        .table tbody tr {
+            border: 1px solid #dddddd;
+        }
+
+        .grey {
+            background-color: lightgrey;
+            color: hsl(152, 94%, 30%);
+        }
+
+        .grey:hover {
+            background-color: grey;
+            color: green;
+            cursor: pointer;
+        }
+
+        .white {
+            background-color: #ffffff;
+        }
+
+        #lasttr {
+            border-bottom: hsl(138, 98%, 41%)
+        }
+
+        input:hover {
+            background-color: rgb(229, 227, 103);
+        }
+
+        input:focus {
+            background-color: lightcoral;
+            padding: 5px;
+        }
+
+
+        button {
+            border: none;
+            color: rgba(0, 178, 27, 0.712);
+            padding: 16px 32px;
+            font-size: 16px;
+            margin: 4px 2px;
+            background-color: #feffff;
+            cursor: pointer;
+        }
+
+        button:hover {
+            border: none;
+            color: rgb(255, 255, 255);
+            padding: 16px 32px;
+            font-size: 16px;
+            margin: 4px 2px;
+            background-color: #00b928b8;
+            cursor: pointer;
+        }
+
+        button:active {
+            border: none;
+            color: rgba(0, 177, 30, 0.77);
+            padding: 16px 32px;
+            font-size: 16px;
+            margin: 4px 2px;
+            background-color: #ffffff;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <header>About the website</header>
+    <div>
+        <img src="pic2.jpg" alt="pic"> <img src="pic3.jpg" alt="pic"> <img src="pic4.jpg" alt="pic">
+    </div>
+    <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Id suscipit iusto inventore perspiciatis. Quam,
+        molestiae doloribus enim quae nisi id sed sapiente excepturi soluta molestias neque quo repellendus voluptatum
+        nesciunt.
+    </p>
+    <div>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>
+                        rank
+                    </th>
+                    <th>
+                        name
+                    </th>
+                    <th>
+                        points
+                    </th>
+                    <th>
+                        team
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="white">
+                    <td>
+                        1
+                    </td>
+                    <td>
+                        domenic
+                    </td>
+                    <td>
+                        88,110
+                    </td>
+                    <td>
+                        dcode
+                    </td>
+                </tr>
+                <tr class="grey">
+                    <td>
+                        2
+                    </td>
+                    <td>
+                        sally
+                    </td>
+                    <td>
+                        72,400
+                    </td>
+                    <td>
+                        student
+                    </td>
+                </tr>
+                <tr class="white" id="lastr">
+                    <td>
+                        3
+                    </td>
+                    <td>
+                        nick
+                    </td>
+                    <td>
+                        52,300
+                    </td>
+                    <td>
+                        dcode
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <input type="">
+    <button>submit</button>
+</body>
+
+</html>

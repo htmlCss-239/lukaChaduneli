@@ -1,0 +1,146 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: gainsboro;
+}
+
+.con {
+    width: 960px;
+    background-color: white;
+    height: 978px;
+}
+
+.href_con {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-left: 10px;
+    gap: 129px;
+
+}
+
+.main_img {
+    width: 960px;
+}
+
+a {
+    color: black;
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline 5px;
+
+
+}
+
+h1 {
+    width: 340;
+    height: 75;
+    font-weight: 400;
+    font-size: 64px;
+    text-align: center;
+    margin-top: 65px;
+    margin-left: 310px;
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    font-family: "Roboto", sans-serif;
+}
+
+
+#p1 {
+    width: 200;
+    height: 150;
+}
+
+#p2 {
+    width: 225.00001525878906;
+    height: 150;
+}
+
+#p3 {
+    width: 100px;
+    height: 150px;
+
+}
+
+.image_box {
+    display: flex;
+    gap: 5px;
+    margin-top: 55px;
+}
+
+.dot_box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.dot {
+    background-color: black;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.main_image_box {
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+}
+
+.text_box {
+    width: 870px;
+    border: 1px solid black;
+    border-radius: 30px;
+    margin-top: 60px;
+    margin-left: 45px;
+    padding-left: 15px
+}
+
+p {
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+#rules {
+    color: rgb(6, 92, 240);
+    text-decoration: underline;
+}
+
+.inputbox {
+    display: flex;
+    flex-direction: column;
+    height: 128px;
+    background-color: black;
+    margin-top: 55px;
+}
+
+input {
+    height: 40px;
+    padding-left: 10px;
+}
+
+#input1 {
+    margin: 15px 15px 7.5px 15px;
+}
+
+#input2 {
+    margin: 7.5px 15px 15px 15px;
+}
+
+input::placeholder {
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
