@@ -1,0 +1,120 @@
+body {
+    background-color: rgb(208, 208, 208);
+}
+
+nav {
+    background-color: rgb(65, 64, 64);
+    display: flex;
+    /* justify-content: center; */
+    /* padding: 15px o; */
+    /* height: 70px; */
+    box-shadow: 5px 5px 15px rgb(3, 0, 171);
+    position: sticky;
+}
+
+
+nav a:hover {
+    background-color: black;
+    cursor: pointer;
+}
+
+nav a:active {
+    color: black;
+    background-color: #ffffff;
+}
+
+a {
+    color: #ffffff;
+    font-size: xx-large;
+    text-decoration: none;
+    padding: 15px;
+    text-shadow: 3px 3px 10px rgba(101, 3, 83, 0.879);
+
+
+}
+
+div {
+    display: flex;
+    justify-content: center;
+}
+
+table,
+th,
+td {
+    border: 2px solid;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: blueviolet;
+}
+
+td:hover {
+    background-color: rgb(255, 179, 0);
+    padding: 5px;
+    cursor: pointer;
+}
+
+p {
+    font-size: larger;
+}
+
+.img {
+    width: 90px;
+    height: 85px;
+    border-radius: 100px;
+}
+
+.star {
+    position: relative;
+    top: 20px;
+    right: 80px;
+    color: #f40000;
+}
+
+
+.star:hover {
+    color: black;
+    cursor: pointer;
+}
+
+
+textarea {
+    position: relative;
+    top: 50px;
+    right: 165px;
+    width: 280px;
+    height: 100px;
+}
+
+.danger {
+    width: 100px;
+    height: 50px;
+    position: relative;
+    top: 155px;
+    right: 445px;
+    background-color: red;
+}
+
+.danger:hover {
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.send {
+    width: 100px;
+    height: 50px;
+    position: relative;
+    top: 155px;
+    right: 365px;
+    background-color: rgb(6, 158, 6);
+}
+
+.send:hover {
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.ft {
+    background-color: rgb(65, 64, 64);
+}
