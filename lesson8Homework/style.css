@@ -1,0 +1,197 @@
+body {
+    background-color: rgb(161, 238, 255);
+}
+
+header {
+    background-color: rgb(255, 255, 255);
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    text-shadow: blueviolet 5px 5px 5px;
+}
+
+img {
+    width: 300px;
+    height: 180px;
+    transition: all 2s;
+    border-radius: 100px;
+    box-shadow: rgb(126, 0, 0) 10px 10px 10px;
+    margin: 25px;
+}
+
+img:hover {
+    width: 450px;
+    height: auto;
+    transform: skew(30deg);
+    cursor: pointer;
+}
+
+.ipsum {
+    font-size: xx-large;
+    position: relative;
+    animation-name: runboy;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in;
+}
+
+@keyframes runboy {
+    0% {
+        left: 0;
+    }
+
+    20% {
+        color: brown;
+    }
+
+    40% {
+        color: red;
+    }
+
+    60% {
+        color: rgb(255, 0, 0);
+    }
+
+    80% {
+        color: brown;
+    }
+
+    100% {
+        left: 90%;
+    }
+}
+
+.div1 {
+    position: relative;
+    top: 23px;
+}
+
+.div2 {
+    position: relative;
+    bottom: 50px;
+    left: 1250px;
+}
+
+table {
+    border: black solid 1px;
+    border-collapse: collapse;
+}
+
+tr,
+td,
+th {
+    border: black solid 3px;
+    padding: 5px;
+}
+
+th {
+    background-color: palevioletred;
+}
+
+td {
+    background-color: aqua;
+    padding: 10px;
+    transition: 2s;
+}
+
+th:hover {
+    background-color: rgb(216, 0, 0);
+    cursor: pointer;
+}
+
+td:hover {
+    background-color: rgb(0, 0, 255);
+    cursor: pointer;
+    padding: 25px;
+}
+
+.divfot {
+    background-color: rgb(0, 7, 213);
+    /* border: rgb(0, 1, 43) solid; */
+    height: 240px;
+}
+
+.divindiv {
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+}
+
+.divindiv2 {
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+}
+
+.divindiv3 {
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+}
+
+.divindiv4 {
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+}
+
+.divindiv5 {
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+}
+
+.sub {
+    font-size: large;
+}
+
+input {
+    width: 150px;
+    height: 30px;
+    color: aliceblue;
+    background-color: rgb(123, 123, 255);
+    border-color: aliceblue;
+}
+
+button {
+    width: 150px;
+    height: 30px;
+    cursor: pointer;
+    position: relative;
+    top: 5px;
+}
+
+.head {
+    border: white solid 3px;
+    background-color: rgb(0, 1, 78);
+    height: 80px;
+}
+
+i {
+    width: 25px;
+    height: 25px;
+    font-size: xx-large;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+
+.as {
+    display: flex;
+    justify-self: end;
+    position: relative;
+    bottom: 45px;
+    color: black;
+}
+
+.divfot2 {
+    background-color: rgb(123, 123, 255);
+    height: 150px;
+    display: flex;
+    flex-direction: row;
+}
